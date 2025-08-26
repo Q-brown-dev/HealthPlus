@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palindrome Checker</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1> Palindrome Checker</h1>
+    <p>Type a word and click check:</p>
+    <input type="text" id="word" placeholder="Enter word...">
+    <button onclick="checkPalindrome()">Check</button>
+    <div id="result"></div>
+  </div>
+  <div class="container2">
+    <h1> Anagram Checker</h1>
+    <p>Type a word and click check:</p>
+    <input type="text" id="anagram-Word" placeholder="Enter word...">
+    <button onclick="checkAnagram()">Check</button>
+    <div id="result2"></div>
+  </div>
+
+
+  <script>
+    // Anagram 
+
+    function checkAnagram() {
+      const result = document.getElementById("result2");
+      let message = "";
+      const input2 = document.getElementById("anagram-word").value;
+      const word = input2.value;
+
+      const words = word.(/[a-zA-Z]/g);
+      if (input === words) {
+        message = "Its an Anagram";
+         result.textContent = ``
+      }
+
+    }
+  </script>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
