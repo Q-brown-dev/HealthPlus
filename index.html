@@ -2,48 +2,52 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Palindrome Checker</title>
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthPlus Pharmacy</title>
+    <link rel="stylesheet" href="CSS/styles.css">
 </head>
 
 <body>
-  <div class="container">
-    <h1> Palindrome Checker</h1>
-    <p>Type a word and click check:</p>
-    <input type="text" id="word" placeholder="Enter word...">
-    <button onclick="checkPalindrome()">Check</button>
-    <div id="result"></div>
-  </div>
-  <div class="container2">
-    <h1> Anagram Checker</h1>
-    <p>Type a word and click check:</p>
-    <input type="text" id="anagram-Word" placeholder="Enter word...">
-    <button onclick="checkAnagram()">Check</button>
-    <div id="result2"></div>
-  </div>
+    <header>
+        <h1>HealthPlus Pharmacy</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="medicines.html">Medicines</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
+    <section class="hero">
+        <h2>Your Health, Our Priority</h2>
+        <p>Find trusted medicines and health services online.</p>
+        <a href="#services" class="btn">Shop Now</a>
+    </section>
 
-  <script>
-    // Anagram 
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Online Medicines</h3>
+                <p>Order prescribed and OTC medicines easily.</p>
+            </div>
+            <div class="card">
+                <h3>Home Delivery</h3>
+                <p>Fast & safe delivery of your medicines at your doorstep.</p>
+            </div>
+            <div class="card">
+                <h3>Pharmacist Consultation</h3>
+                <p>Get expert advice from licensed pharmacists.</p>
+            </div>
+        </div>
+    </section>
 
-    function checkAnagram() {
-      const result = document.getElementById("result2");
-      let message = "";
-      const input2 = document.getElementById("anagram-word").value;
-      const word = input2.value;
-
-      const words = word.(/[a-zA-Z]/g);
-      if (input === words) {
-        message = "Its an Anagram";
-         result.textContent = ``
-      }
-
-    }
-  </script>
-
-  <script src="js/script.js"></script>
+    <footer>
+        <p>&copy; 2025 HealthPlus Pharmacy. All rights reserved.</p>
+    </footer>
 </body>
 
 </html>
