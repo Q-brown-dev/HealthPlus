@@ -181,6 +181,9 @@
       text-align: center;
   }
 
+  .contact-section h2 {
+    margin-top: 40px;
+  }
   .contact-form {
       display: flex;
       flex-direction: column;
@@ -282,7 +285,7 @@
       justify-content: space-between;
   }
 
-  .remove-btn {
+  .ve-btn {
       background-color: #e74c3c;
       color: white;
       border: none;
