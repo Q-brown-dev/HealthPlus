@@ -52,7 +52,7 @@
           <p class="description">A great product that you'll love. It is reliable and affordable.</p>
 
           <div class="view" id="view">Product added to cart</div>
-          <button class="btn"  onclick="addToCart('Paracetamol ',25641, './images/Paracetamol tab.jpg')">Add
+          <button class="btn" onclick="addToCart('Paracetamol ',25641, './images/Paracetamol tab.jpg')">Add
             to Cart</button>
         </div>
         <!-- Medicines 2 -->
@@ -89,15 +89,81 @@
             to
             Cart</button>
         </div>
+        <div class="product-card">
+          <img src="images/Paracetamol tab.jpg" alt="Product 1">
+          <h3>Paracetamol 1</h3>
+          <p id="price11" class="price"> ₦25,641</p>
+          <p class="description">A great product that you'll love. It is reliable and affordable.</p>
+
+          <div class="view" id="view">Product added to cart</div>
+          <button class="btn" onclick="addToCart('Paracetamol ',25641, './images/Paracetamol tab.jpg')">Add
+            to Cart</button>
+        </div>
+        <!-- Medicines 2 -->
+        <div class="product-card">
+          <img src="images/amoxicillin tab.png" alt="Product 2">
+          <h3>Medicines 2</h3>
+          <p class="price" id="Price12">₦15,837</p>
+          <p class="description">A great product that you'll love. It is reliable and affordable.</p>
+
+          <div class="view" id="view2">Product added to cart</div>
+          <button class="btn2" onclick="addToCart('Amoxicillin', 15837, './images/amoxicillin tab.png')">Add to
+            Cart</button>
+        </div>
+        <!-- Medicines 3 -->
+        <div class="product-card">
+          <img src="images/diclofenac tablet.webp" alt="Product 3">
+          <h3>Medicines 3</h3>
+          <p class="price" id="Price3">₦42,586</p>
+          <p class="description">A great product that you'll love. It is reliable and affordable.</p>
+          <div class="view" id="view3">Product added to cart</div>
+          <button class="btn3" onclick="addToCart('Diclofenac', 42586, './images/diclofenac tablet.webp')">Add
+            to
+            Cart</button>
+        </div>
+
+        <!-- Medicines 4 -->
+        <div class="product-card">
+          <img src="images/BENADRY.jpg" alt="Product 4">
+          <h3>Medicines 4</h3>
+          <p class="price" id="price4">₦33,805</p>
+          <p class="description">A great product that you'll love. It is reliable and affordable.</p>
+          <div class="view" id="view4">Product added to cart </div>
+          <button id="btn4" onclick="addToCart('Bendary', 33805, './images/BENADRY.jpg')">Add
+            to
+            Cart</button>
+        </div>
+        <!-- Medicines 4 -->
+        <div class="product-card">
+          <img src="images/BENADRY.jpg" alt="Product 4">
+          <h3>Medicines 4</h3>
+          <p class="price" id="price4">₦33,805</p>
+          <p class="description">A great product that you'll love. It is reliable and affordable.</p>
+          <div class="view" id="view4">Product added to cart </div>
+          <button id="btn4" onclick="addToCart('Bendary', 33805, './images/BENADRY.jpg')">Add
+            to
+            Cart</button>
+        </div>
+        <!-- Medicines 4 -->
+        <div class="product-card">
+          <img src="images/BENADRY.jpg" alt="Product 4">
+          <h3>Medicines 4</h3>
+          <p class="price" id="price4">₦33,805</p>
+          <p class="description">A great product that you'll love. It is reliable and affordable.</p>
+          <div class="view" id="view4">Product added to cart </div>
+          <button id="btn4" onclick="addToCart('Bendary', 33805, './images/BENADRY.jpg')">Add
+            to
+            Cart</button>
+        </div>
 
       </div>
 
   </section>
-  
+
 
 
   <script src="js/script.js"></script>
- 
+
 
   <script>
     const btn = document.querySelector(".btn").addEventListener("click", () => {
@@ -112,7 +178,7 @@
         document.getElementById("view2").classList.add("fade-Out")
       }, 5000)
     });
-    
+
     const btn3 = document.querySelector(".btn3").addEventListener("click", () => {
       document.getElementById("view3").classList.add("active");
       setTimeout(() => {
@@ -126,7 +192,7 @@
       }, 5000)
     });
   </script>
- 
+
 </body>
 
 </html>
