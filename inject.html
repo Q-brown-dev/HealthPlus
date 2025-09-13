@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: Verdana;
+        }
+
+        body {
+            border-color: #aaa;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 20%;
+            gap: 30px;
+        }
+
+        .view {
+            display: none;
+            margin-bottom: 40px;
+        }
+
+        button {
+            height: 35px;
+            width: 120px;
+            cursor: pointer;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .fade-Out {
+            transition: 4s ease-in;
+            display: none;
+        }
+    </style>
+    <div class="container">
+        <div class="view">View Lorem, ipsum dolor.</div>
+        <button id="btn" onclick="addToCart()">Add to cart</button>
+    </div>
+    
+
+    <script>
+      
+        function addToCart() {
+            document.querySelector(".view").classList.add("active");
+            setTimeout(() => {
+                document.querySelector(".view").classList.add("fade-Out")
+            },2500)
+        }
+    </script>
+</body>
+
+</html>
