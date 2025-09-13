@@ -21,4 +21,4 @@ A modern pharmacy web project that allows users to browse medicines, explore ser
 - Live pharmacist chat support
 
 ## 📷 Preview
-![Pharmacy Website Screenshot](./images/pharmacy-preview.png)
+![Pharmacy Website Screenshot](./images/HomePage.png)
