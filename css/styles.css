@@ -12,7 +12,7 @@
 
   /* Header */
   header {
-    background: #2980b9;
+      background: #2980b9;
       /* background: #000; */
       position: fixed;
       top: 0;
@@ -26,6 +26,7 @@
       opacity: 0;
       transform: translateY(-60px);
       animation: slideDown 1s ease forwards;
+      margin-bottom: 12px;
   }
 
   header h1 {
@@ -84,15 +85,6 @@
       }
   }
 
-  @keyframes glow {
-      from {
-          text-shadow: 0 0 5px #ffd700, 0 0 15px #ffd700;
-      }
-
-      to {
-          text-shadow: 0 0 15px #ffd700, 0 0 25px #ffd700;
-      }
-  }
 
   .hero {
       background: url('../images/pharmacy.jpg') no-repeat center/cover;
@@ -214,28 +206,7 @@
   }
 
   /* Medicines */
-  .services-section {
-      padding: 60px 20px;
-      text-align: center;
-  }
-
-  .services-grid {
-      display: grid;
-      gap: 20px;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  }
-
-  .service-card {
-      background: #fff;
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-      transition: transform 0.3s;
-  }
-
-  .service-card:hover {
-      transform: translateY(-8px);
-  }
+ 
 
   .respond {
       color: green;
@@ -243,6 +214,198 @@
       font-size: 1rem;
       font-weight: bolder;
   }
+
+
+
+ 
+
+  .btn {
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #2ecc71;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+  }
+
+  .btn:hover {
+      background: #27ae60;
+  }
+
+
+  .view {
+      display: none;
+  }
+
+  .cart-view-btn {
+      height: 35px;
+      width: 100px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+  }
+
+  .cart {
+      position: fixed;
+      top: 0;
+      right: -400px;
+      width: 300px;
+      height: 100vh;
+      background: #fff;
+      box-shadow: -2px 0 10px rgba(0, 0, 0, 0.3);
+      padding: 20px;
+      overflow-y: auto;
+      transition: right 0.4s ease-in-out;
+      z-index: 1000;
+  }
+
+  .cart.open {
+      right: 0;
+  }
+
+  .cart img {
+      width: 50px;
+      margin-right: 10px;
+      vertical-align: middle;
+  }
+
+  #cart-items {
+      margin: 20px 0;
+  }
+
+  .cart-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      justify-content: space-between;
+  }
+
+  .remove-btn {
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+  }
+
+
+
+  .button {
+      background-color: #222423;
+      width: 120px;
+      color: white;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+  }
+
+  /* =====<-->====
+===for pets array=== */
+.products {
+    margin-bottom: 30px;
+    margin-top: 30pxx;
+  }
+  
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+  
+  .product-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+  }
+  
+  .product-card:hover {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .product-card h3 {
+    margin: 15px;
+    color: #333;
+  }
+  
+  .product-card .price {
+    margin: 0 15px;
+    /* text-align: center; */
+    color: red;
+    font-weight: bold;
+  }
+  
+  .product-card .description {
+    margin: 15px;
+    font-size: 0.9em;
+    color: #666;
+  }
+  
+  .product-card button {
+    display: block;
+    width: calc(100% - 30px);
+    margin: 15px;
+    padding: 10px;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 1em;
+    transition: background-color 0.3s;
+  }
+  
+  .product-card button:hover {
+    background: linear-gradient(to right, #04aedd, #0761ce);
+  }
+
+  .products,
+  .container ,
+  h2 {
+    margin-bottom: 20px;
+  }
+  .active {
+      transition: 0.5s ease-in-out;
+      display: block;
+      color: forestgreen;
+      font-weight: bolder;
+      text-align: center;
+      animation: fadeInUp 0.5s ease-out;
+      z-index: 1001;
+
+  }
+
+  .fade-Out {
+      opacity: 0;
+      transition: 0.5s ease-in;
+      z-index: 1001;
+      display: none;
+  }
+
+  @keyframes fadeInUp {
+      to {
+          opacity: 1;
+          transform: translateY(0px);
+      }
+
+      from {
+          opacity: 0;
+          transform: translateY(20px);
+      }
+  }
+
 
   @keyframes slideDown {
       from {
