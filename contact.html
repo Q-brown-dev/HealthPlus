@@ -1,24 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <link rel="stylesheet" href="CSS/styles.css">
 </head>
+
 <body>
+
+  <header>
+    <h1>HealthPlus Pharmacy</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="medicines.html">Medicines</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="cart-view-btn" onclick="openCart()">View cart </button>
+  </header>
   <!-- contact.html -->
-<section class="contact-section">
-  <h2>Contact Us 📞</h2>
-  <p>Need help with your prescriptions? Reach us below:</p>
-  <form class="contact-form"  id="form">
-    <input type="text" placeholder="Full Name" required>
-    <input type="email" placeholder="Email" required>
-    <textarea rows="4" placeholder="Your message..." required></textarea>
-    <button type="submit" class="btn">Send Message</button>
-  </form>
-</section>
-<p id="respond" class="respond"></p>
+  <section class="contact-section">
+    <h2>Contact Us 📞</h2>
+    <p>Need help with your prescriptions? Reach us below:</p>
+    <form class="contact-form" id="form">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea rows="4" placeholder="Your message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+  <p id="respond" class="respond"></p>
   <script src="js/script.js"></script>
 </body>
+
 </html>
